@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "glassvisuals",
+  "version": "0.1.0",
+  "name": "Glass Visuals",
+  "description": "Client-side visual interface and HUD for Minecraft.",
+  "environment": "client",
+  "entrypoints": {"client": ["pl.glassvisuals.GlassVisualsClient"]},
+  "depends": {"fabricloader": ">=0.18.4", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*"}
+}
